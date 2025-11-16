@@ -1,0 +1,5 @@
+.venv
+.git
+.gitattributes
+__pycache__
+temporary.json
